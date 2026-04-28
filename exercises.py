@@ -39,9 +39,10 @@ print_greeting()
 # - Ensure to provide feedback for non-alphabetical or invalid entries.
 
 def check_letter():
-    # Your control flow logic goes here
-    def check_letter():
+        # Your code goes here. Remember to indent!
     letter = input("Enter a letter: ")
+
+    if len(letter) == 1 and letter.isalpha():
         letter = letter.lower()
 
         if letter in "aeiou":
@@ -50,7 +51,6 @@ def check_letter():
             print(f"The letter {letter} is a consonant")
     else:
         print("Invalid input. Please enter a single letter")
-
 # Call the function
 check_letter()
 
